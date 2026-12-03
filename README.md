@@ -2,7 +2,7 @@
 
 **IT Infrastructure Engineer | Developer**
 
-- 🖥️ Currently working in Financial IT Infrastructure Operations
+- 🖥️ Financial IT Infrastructure Operations
 - ⚙️ System Monitoring, Batch Operations & Incident Response
 - 🔐 Interested in Cybersecurity, Network Infrastructure & AI Automation
 - 💻 Developing Web and Desktop Applications
